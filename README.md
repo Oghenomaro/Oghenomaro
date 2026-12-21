@@ -2,7 +2,7 @@
 
 I'm a Data Science MSc graduate (University of Wolverhampton, 2026) with a BSc in Software Engineering and industry experience building data environments and analysing system telemetry.
 
-I enjoy turning messy, real-world data into reliable answers, and testing them properly. I'm looking for graduate and entry-level Data Analyst, Data Scientist and ML Engineer roles in the UK (Birmingham, Manchester, London, hybrid or remote).
+I enjoy turning messy, real-world data into reliable answers, and testing them properly. I'm looking for graduate and entry-level Data Analyst, Data Scientist and ML Engineer roles.
 
 Featured projects
 
