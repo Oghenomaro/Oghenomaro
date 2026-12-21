@@ -1,16 +1,19 @@
-## Hi there 👋
+Hi, I'm Oghenomaro 👋
 
-<!--
-**Oghenomaro/Oghenomaro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Data Science MSc graduate (University of Wolverhampton, 2026) with a BSc in Software Engineering and industry experience building data environments and analysing system telemetry.
 
-Here are some ideas to get you started:
+I enjoy turning messy, real-world data into reliable answers, and testing them properly. I'm looking for graduate and entry-level Data Analyst, Data Scientist and ML Engineer roles in the UK (Birmingham, Manchester, London, hybrid or remote).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Featured project
+
+Recovering Missing Environmental Sensor Data, my MSc dissertation. A reproducible benchmark of six imputation methods on real weather-station data, tested under simulated sensor failures. Ridge lag regression with time-of-day features cut error by up to 27% compared with the standard approach (linear interpolation). Validated with paired statistical tests, unit tests and a replication on a second year of data.
+
+Python pandas scikit-learn SciPy time series statistical testing
+
+Tools I work with
+Languages: Python, SQL, R, SAS, Java, JavaScript
+Data & ML: pandas, NumPy, scikit-learn, SciPy, matplotlib, regression, classification, clustering, time-series analysis
+Engineering: Docker, Jupyter, Git, unit testing, Linux
+Get in touch
+
+LinkedIn · oghenomaroejakpovi@gmail.com
