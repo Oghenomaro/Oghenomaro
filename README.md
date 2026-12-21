@@ -1,4 +1,4 @@
-Hi, I'm Oghenomaro 👋
+#Hi, I'm Oghenomaro 👋
 
 I'm a Data Science MSc graduate (University of Wolverhampton, 2026) with a BSc in Software Engineering and industry experience building data environments and analysing system telemetry.
 
