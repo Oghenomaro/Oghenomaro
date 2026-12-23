@@ -2,7 +2,7 @@
 
 I'm a Data Science MSc graduate (University of Wolverhampton, 2026) with a BSc in Software Engineering and industry experience building data environments and analysing system telemetry.
 
-I enjoy turning messy, real-world data into reliable answers, and testing them properly. I'm looking for graduate and entry-level Data Analyst, Data Scientist and ML Engineer roles.
+I enjoy turning messy, real-world data into reliable answers, and testing them properly. I'm looking for graduate and entry-level Data Analyst, Data Scientist and ML Engineer roles in the UK (Birmingham, Manchester, London, hybrid or remote).
 
 Featured projects
 
@@ -20,4 +20,4 @@ Data & ML: tidyverse, ggplot2, pandas, NumPy, scikit-learn, SciPy, matplotlib, r
 Engineering: Docker, Jupyter, Git, unit testing, Linux
 Get in touch
 
-LinkedIn · oghenomaroejakpovi@gmail.com
+🎮 Portfolio: oghenomaro.github.io · LinkedIn · oghenomaroejakpovi@gmail.com
